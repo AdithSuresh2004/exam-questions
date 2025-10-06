@@ -234,54 +234,14 @@ npm test
    ```
    exam_name/subject/topic/question_file.json
    ```
-
-2. **Follow the JSON schema**
-   - Use the provided schema files in `/schemas`
-   - Validate your JSON before submitting
-
-3. **Include comprehensive explanations**
+2. **Include comprehensive explanations**
    - Step-by-step solutions
    - Alternative methods where applicable
    - Visual aids using LaTeX when helpful
 
-4. **Test mathematical expressions**
+3. **Test mathematical expressions**
    - Verify LaTeX rendering using [KaTeX demo](https://katex.org/)
    - Ensure proper escaping in JSON strings
-
-## 📊 Question Statistics
-
-### Current Collection
-- **Total Questions**: 1,000+
-- **NIMCET Questions**: 500+
-- **CUET PG Questions**: 300+
-- **GATE Questions**: 200+
-
-### By Difficulty
-- **Easy**: 30%
-- **Medium**: 50%
-- **Hard**: 20%
-
-### By Subject
-- **Mathematics**: 40%
-- **Computer Science**: 30%
-- **Logical Reasoning**: 20%
-- **English**: 10%
-
-## ✅ Quality Standards
-
-### Question Requirements
-- ✅ **Accurate Content**: All questions must be factually correct
-- ✅ **Clear Language**: Unambiguous and professional language
-- ✅ **Detailed Explanations**: Step-by-step solutions with reasoning
-- ✅ **Proper Formatting**: Consistent JSON structure and LaTeX syntax
-- ✅ **Appropriate Difficulty**: Correctly tagged difficulty levels
-- ✅ **Original Content**: No copyright violations
-
-### Review Process
-1. **Automated Validation**: JSON schema and LaTeX syntax checking
-2. **Peer Review**: Community review for accuracy and clarity
-3. **Expert Review**: Subject matter expert verification
-4. **Final Approval**: Maintainer approval before merge
 
 ## 🤝 Contributing
 
@@ -350,23 +310,6 @@ We welcome contributions from educators, students, and subject matter experts!
 
 ## 🔍 Validation & Testing
 
-### Automated Validation
-```bash
-# Validate JSON schema
-# npm run validate:schema
-
-# Check LaTeX syntax
-# npm run validate:latex
-
-# Run all validation tests
-# npm run validate:all
-
-# Generate validation report
-# npm run report
-```
-
-> **Note**: Automated validation tools are currently under development.
-
 ### Manual Testing Checklist
 - [ ] Question text is clear and unambiguous
 - [ ] All four options are plausible
@@ -398,42 +341,6 @@ MockTest Hub reads from:
 │   └── manifest.json
 ```
 
-## 🛠️ Development Tools
-
-### Validation Scripts
-- `validate.js` - JSON schema validation
-- `latex-check.js` - LaTeX syntax verification
-- `duplicate-check.js` - Question ID uniqueness
-- `quality-check.js` - Content quality assessment
-
-### Utility Scripts
-- `merge.js` - Combine question sets
-- `export.js` - Generate different formats
-- `stats.js` - Generate statistics reports
-- `backup.js` - Create repository backups
-
-### Testing Framework
-```bash
-# Run unit tests
-# npm test
-
-# Run integration tests
-# npm run test:integration
-
-# Generate coverage report
-# npm run test:coverage
-```
-
-> **Note**: Testing framework is currently under development.
-
-## 📞 Support & Community
-
-### Getting Help
-- **📖 Documentation**: Check the detailed guides in `/docs`
-- **❓ Issues**: Report problems or ask questions
-- **💬 Discussions**: Join community discussions on GitHub
-- **📧 Contact**: Reach out to maintainers directly
-
 ### Community Guidelines
 - **Be respectful** and professional in all interactions
 - **Follow academic integrity** principles
@@ -456,46 +363,6 @@ This project is licensed under the **MIT License** - see the [LICENSE](LICENSE) 
 - Contributors retain attribution rights
 - Educational use encouraged and promoted
 - Commercial use requires proper attribution
-
-## 👥 Contributors
-
-### Core Team
-- **Adith Suresh** - [@AdithSuresh2004](https://github.com/AdithSuresh2004) - Project Lead & Maintainer
-
-### Contributors by Category
-
-#### Subject Matter Experts
-- Mathematics specialists
-- Computer Science professionals
-- Education professionals
-- Industry experts
-
-#### Community Contributors
-- Students preparing for exams
-- Educators and teachers
-- Open source enthusiasts
-- Quality assurance volunteers
-
-## 🙏 Acknowledgments
-
-### Special Thanks
-- **Educational institutions** providing syllabus guidelines
-- **Students and educators** for valuable feedback and testing
-- **Open source community** for tools and libraries
-- **Subject matter experts** for content validation and review
-
-### Inspiration & Resources
-- Official exam conducting bodies (NTA, NIU, etc.)
-- Educational research on effective assessment
-- Open educational resources (OER) community
-- Academic publishers and educational content creators
-
-##  Repository Statistics
-
-[![GitHub stars](https://img.shields.io/github/stars/AdithSuresh2004/exam_questions?style=social)](https://github.com/AdithSuresh2004/exam_questions/stargazers)
-[![GitHub forks](https://img.shields.io/github/forks/AdithSuresh2004/exam_questions?style=social)](https://github.com/AdithSuresh2004/exam_questions/network/members)
-[![GitHub issues](https://img.shields.io/github/issues/AdithSuresh2004/exam_questions)](https://github.com/AdithSuresh2004/exam_questions/issues)
-[![GitHub pull requests](https://img.shields.io/github/issues-pr/AdithSuresh2004/exam_questions)](https://github.com/AdithSuresh2004/exam_questions/pulls)
 
 ---
 
