@@ -1,8 +1,42 @@
 # 📚 MockTest Hub - Exam Questions Repository
 
-A comprehensive collection of competitive exam questions in structured JSON format, designed for the [MockTest Hub](https://github.com/AdithSuresh2004/mocktest-hub) platform. This repository contains high-quality questions for various entrance exams with detailed explanations and LaTeX math support.
+A comprehensive collection of competitive exam questions in structured JSON format, designed for the [MockTest Hub](https://github.c### Setting Up Development Environment
 
-[![Questions](https://img.shields.io/badge/Questions-1000+-brightgreen.svg)](https://github.com/AdithSuresh2004/exam_questions)
+```bash
+# Clone the repository
+git clone https://github.com/AdithSuresh2004/exam_questions.git
+cd exam_questions
+
+# Install dependencies (for validation scripts)
+# npm install
+
+# Validate all questions
+# npm run validate
+
+# Run tests
+# npm test
+```
+
+> **Note**: Development tools and validation scripts are currently under development and not yet available.04/mocktest-hub) platform. This repository contains high-quality questions for various entrance exams with detailed explanations and LaTeX math support.
+
+[![Questions]### Development Tools
+
+<!-- Currently under development -->
+<!-- 
+### Validation Scripts
+- `validate.js` - JSON schema validation
+- `latex-check.js` - LaTeX syntax verification
+- `duplicate-check.js` - Question ID uniqueness
+- `quality-check.js` - Content quality assessment
+
+### Utility Scripts
+- `merge.js` - Combine question sets
+- `export.js` - Generate different formats
+- `stats.js` - Generate statistics reports
+- `backup.js` - Create repository backups
+-->
+
+> **Note**: Development tools and utility scripts are currently under development and will be available in future releases.shields.io/badge/Questions-1000+-brightgreen.svg)](https://github.com/AdithSuresh2004/exam_questions)
 [![JSON Schema](https://img.shields.io/badge/Format-JSON_Schema-blue.svg)](https://json-schema.org/)
 [![LaTeX Support](https://img.shields.io/badge/Math-LaTeX_Supported-orange.svg)](https://katex.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
@@ -280,9 +314,11 @@ We welcome contributions from educators, students, and subject matter experts!
 
 4. **Validate Your Changes**
    ```bash
-   npm run validate
-   npm run lint
+   # npm run validate
+   # npm run lint
    ```
+   
+   > **Note**: Automated validation tools are currently under development.
 
 5. **Submit Pull Request**
    - Provide clear description of changes
@@ -317,17 +353,19 @@ We welcome contributions from educators, students, and subject matter experts!
 ### Automated Validation
 ```bash
 # Validate JSON schema
-npm run validate:schema
+# npm run validate:schema
 
 # Check LaTeX syntax
-npm run validate:latex
+# npm run validate:latex
 
 # Run all validation tests
-npm run validate:all
+# npm run validate:all
 
 # Generate validation report
-npm run report
+# npm run report
 ```
+
+> **Note**: Automated validation tools are currently under development.
 
 ### Manual Testing Checklist
 - [ ] Question text is clear and unambiguous
@@ -377,14 +415,16 @@ MockTest Hub reads from:
 ### Testing Framework
 ```bash
 # Run unit tests
-npm test
+# npm test
 
 # Run integration tests
-npm run test:integration
+# npm run test:integration
 
 # Generate coverage report
-npm run test:coverage
+# npm run test:coverage
 ```
+
+> **Note**: Testing framework is currently under development.
 
 ## 📞 Support & Community
 
@@ -450,30 +490,7 @@ This project is licensed under the **MIT License** - see the [LICENSE](LICENSE) 
 - Open educational resources (OER) community
 - Academic publishers and educational content creators
 
-## 🗺️ Roadmap
-
-### Short Term (Next 3 months)
-- [ ] **AI-powered question generation** assistance tools
-- [ ] **Automated difficulty assessment** using ML
-- [ ] **Enhanced validation pipeline** with better error reporting
-- [ ] **Visual question editor** for easier contribution
-- [ ] **Mobile-optimized review interface**
-
-### Medium Term (6 months)
-- [ ] **Multi-language support** for questions and explanations
-- [ ] **Video explanation integration** for complex problems
-- [ ] **Collaborative editing features** for team contributions
-- [ ] **Advanced analytics dashboard** for question performance
-- [ ] **Automated question tagging** using NLP
-
-### Long Term (1 year)
-- [ ] **Integration with educational platforms** (Moodle, Canvas, etc.)
-- [ ] **API for third-party applications**
-- [ ] **Blockchain-based content verification**
-- [ ] **International exam support** (SAT, GRE, etc.)
-- [ ] **Adaptive question recommendation system**
-
-## 📊 Repository Statistics
+##  Repository Statistics
 
 [![GitHub stars](https://img.shields.io/github/stars/AdithSuresh2004/exam_questions?style=social)](https://github.com/AdithSuresh2004/exam_questions/stargazers)
 [![GitHub forks](https://img.shields.io/github/forks/AdithSuresh2004/exam_questions?style=social)](https://github.com/AdithSuresh2004/exam_questions/network/members)
@@ -492,6 +509,5 @@ This project is licensed under the **MIT License** - see the [LICENSE](LICENSE) 
 
 **Related Projects:**
 - 🎯 [MockTest Hub](https://github.com/AdithSuresh2004/mocktest-hub) - The main exam platform
-- 📱 [MockTest Mobile](https://github.com/AdithSuresh2004/mocktest-mobile) - Mobile app (coming soon)
 
 </div>
