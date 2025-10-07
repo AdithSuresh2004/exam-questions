@@ -1,6 +1,6 @@
 # 📚 MockTest Hub - Exam Questions Repository
 
-A comprehensive collection of competitive exam questions in structured JSON format, designed for the [MockTest Hub](https://github.c### Setting Up Development Environment
+A comprehensive collection of competitive exam questions in structured JSON format, designed for the [MockTest Hub](https://github.com/adithsuresh2004/mocktest-hub) Setting Up Development Environment
 
 ```bash
 # Clone the repository
